@@ -1,0 +1,44 @@
+1. Acceptance Criteria (Given–When–Then)
+
+US-1: Student Registration
+- Given the student is on the registration page.
+- When valid details are entered.
+- Then a new student account should be created.
+US-2: Student Login
+- Given the student has a registered account.
+- When correct credentials are entered.
+- Then the student should log in successfully.
+US-3: View Events
+- Given the student is logged in.
+- When the events page is opened.
+- Then upcoming events should be displayed.
+US-4: Event Registration
+- Given the student is logged in.
+- When the student clicks the Register button.
+- Then event registration should be confirmed.
+US-5: Add Events
+- Given the admin is logged in.
+- When valid event details are submitted.
+- Then the event should be added to the system.
+US-6: Approve Participation
+- Given a student has registered for an event.
+- When the admin approves the request.
+- Then the student status should change to Approved.
+
+2. Definition of Ready (DoR)
+
+A user story is considered Ready when:
+1. Story description is clear.
+2. Acceptance criteria are defined.
+3. Priority is assigned.
+4. Dependencies are identified.
+5. Story is approved by the team.
+
+3. Definition of Done (DoD)
+
+A user story is considered Done when:
+1. Code development is completed.
+2. Acceptance criteria are satisfied.
+3. Unit testing is completed.
+4. Code is reviewed.
+5. No critical bugs remain
